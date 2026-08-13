@@ -1,0 +1,17 @@
+Plaintext
+# Environment variables
+.env
+*.env.*
+
+# Dependencies & Node modules
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+build/
+*.exe
+
+# IDE / OS settings
+.vscode/
+.DS_Store
